@@ -1,0 +1,15 @@
+// 가상 시나리오. scenarios/make_scenarios.py가 만든다. 실측 데이터 아님.
+{"t": 0, "source": "aa_hur", "payload": {"distance_meters": 600, "next_event_type": 4, "turn_side": 2, "road": "판교역로"}}
+{"t": 1, "source": "aa_hur", "payload": {"distance_meters": 500, "next_event_type": 4, "turn_side": 2, "road": "판교역로"}}
+{"t": 2, "source": "aa_hur", "payload": {"distance_meters": 400, "next_event_type": 4, "turn_side": 2, "road": "판교역로"}}
+{"t": 3, "source": "aa_hur", "payload": {"distance_meters": 300, "next_event_type": 4, "turn_side": 2, "road": "판교역로"}}
+{"t": 4, "source": "aa_hur", "payload": {"distance_meters": 200, "next_event_type": 4, "turn_side": 2, "road": "판교역로"}}
+{"t": 5, "source": "aa_hur", "payload": {"distance_meters": 100, "next_event_type": 4, "turn_side": 2, "road": "판교역로"}}
+{"t": 6, "source": "aa_hur", "payload": {"distance_meters": 1500, "next_event_type": 8, "turn_side": 1, "road": "경부고속도로 서울방향"}}
+{"t": 7, "source": "aa_hur", "payload": {"distance_meters": 1300, "next_event_type": 8, "turn_side": 1, "road": "경부고속도로 서울방향"}}
+{"t": 8, "source": "aa_hur", "payload": {"distance_meters": 1100, "next_event_type": 8, "turn_side": 1, "road": "경부고속도로 서울방향"}}
+{"t": 9, "source": "aa_hur", "payload": {"distance_meters": 900, "next_event_type": 8, "turn_side": 1, "road": "경부고속도로 서울방향"}}
+{"t": 10, "source": "aa_hur", "payload": {"distance_meters": 400, "next_event_type": 13, "turn_side": 3, "turn_number": 2, "road": "회전교차로"}}
+{"t": 11, "source": "aa_hur", "payload": {"distance_meters": 400, "next_event_type": 13, "turn_side": 3, "turn_number": 2, "road": "회전교차로"}}
+{"t": 12, "source": "aa_hur", "payload": {"distance_meters": 400, "next_event_type": 13, "turn_side": 3, "turn_number": 2, "road": "회전교차로"}}
+{"t": 13, "source": "aa_hur", "payload": {"distance_meters": -1, "next_event_type": 0}}

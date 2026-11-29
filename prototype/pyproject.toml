@@ -1,0 +1,14 @@
+[project]
+name = "w222hud"
+version = "0.1.0"
+description = "W222 순정 HUD 연동 연구용 프로토타입 (실차 연결 없음)"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+png = ["Pillow>=10"]
+test = ["pytest>=7"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

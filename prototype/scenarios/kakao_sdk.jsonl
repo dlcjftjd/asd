@@ -1,0 +1,10 @@
+// 가상 시나리오. scenarios/make_scenarios.py가 만든다. 실측 데이터 아님.
+{"t": 0, "source": "kakao_knsdk", "payload": {"guiding": true, "rg_code": 1, "dist": 500, "road_name": "분당수서로", "dir_name": "수서", "speed": 55, "safeties": [{"code": "KNSafetyCode_SpeedViolationCamera", "dist": 400, "speed_limit": 60}]}}
+{"t": 1, "source": "kakao_knsdk", "payload": {"guiding": true, "rg_code": 1, "dist": 400, "road_name": "분당수서로", "dir_name": "수서", "speed": 55, "safeties": [{"code": "KNSafetyCode_SpeedViolationCamera", "dist": 300, "speed_limit": 60}]}}
+{"t": 2, "source": "kakao_knsdk", "payload": {"guiding": true, "rg_code": 1, "dist": 300, "road_name": "분당수서로", "dir_name": "수서", "speed": 55, "safeties": [{"code": "KNSafetyCode_SpeedViolationCamera", "dist": 200, "speed_limit": 60}]}}
+{"t": 3, "source": "kakao_knsdk", "payload": {"guiding": true, "rg_code": 1, "dist": 200, "road_name": "분당수서로", "dir_name": "수서", "speed": 55, "safeties": [{"code": "KNSafetyCode_SpeedViolationCamera", "dist": 100, "speed_limit": 60}]}}
+{"t": 4, "source": "kakao_knsdk", "payload": {"guiding": true, "rg_code": 1, "dist": 100, "road_name": "분당수서로", "dir_name": "수서", "speed": 55, "safeties": [{"code": "KNSafetyCode_SpeedViolationCamera", "dist": 0, "speed_limit": 60}]}}
+{"t": 5, "source": "kakao_knsdk", "payload": {"guiding": true, "rg_code": 20, "dist": 300, "road_name": "내곡로", "speed": 40, "safeties": [{"code": "KNSafetyCode_ChildrenProtectionZone", "dist": 120, "speed_limit": 30}]}}
+{"t": 6, "source": "kakao_knsdk", "payload": {"guiding": true, "rg_code": 20, "dist": 300, "road_name": "내곡로", "speed": 40, "safeties": [{"code": "KNSafetyCode_ChildrenProtectionZone", "dist": 120, "speed_limit": 30}]}}
+{"t": 7, "source": "kakao_knsdk", "payload": {"guiding": true, "rg_code": 20, "dist": 300, "road_name": "내곡로", "speed": 40, "safeties": [{"code": "KNSafetyCode_ChildrenProtectionZone", "dist": 120, "speed_limit": 30}]}}
+{"t": 8, "source": "kakao_knsdk", "payload": {"guiding": false, "speed": 0}}
